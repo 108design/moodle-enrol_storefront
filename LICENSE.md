@@ -2,59 +2,29 @@
 
 Copyright © 2026 Andreas Giesen <andreas@108design.com>. All rights reserved.
 
-This is a source-available commercial software license, not an open-source
-license. The Software is licensed, not sold.
-
 ## 1. Definitions
 
-“Software” means this Storefront enrolment plugin distribution and its
-documentation, excluding Third-Party Components identified below. “Author”
-means Andreas Giesen. “Licensee” means the person or legal entity exercising
-rights under this license. “Internal Use” means use for the Licensee's own
-operations and excludes providing the Software itself as a product or service
-to third parties.
+The “Author” is Andreas Giesen (108design). “Software” means the Author’s own parts of the distribution identified above and its documentation. The “Licensee” is the person or organisation receiving this licence, addressed as “you”. “Third-Party Components” are parts of the distribution owned by others. The source code is available for inspection. This is not an open-source licence.
 
-## 2. License grant
+## 2. Licence grant
 
-Subject to these terms, the Author grants the Licensee a limited,
-non-exclusive, non-transferable and non-sublicensable right to install, run and
-use the Software for Internal Use. Features designated as Pro Features require
-a valid entitlement unless the Author expressly makes them available without
-charge, including during beta testing or evaluation.
+The Author grants you a non-exclusive right to install, run and use the Software for your own operations (“Internal Use”). Subject to mandatory law, this right is non-transferable and non-sublicensable. You may use it to deliver your Moodle services to learners and customers. You may use the included features at no charge on production, development and test systems without activation or a 108design account. Separate requirements apply to other components and services. Enrolment requires a compatible Storefront host. Its licence applies separately.
 
-The number and type of permitted production, development, test or staging
-installations are determined by the applicable entitlement or written
-agreement.
+## 3. Pre-release versions
 
-## 3. Beta versions
+Only versions expressly identified as pre-releases are treated as such. Their descriptions list known limitations. Agreed features and statutory remedies remain unaffected.
 
-Beta versions may be incomplete,
-experimental, unstable or unsupported. Features, data formats, interfaces and
-entitlement rules may change or be removed before a stable release.
+## 4. Modifications and contractors
 
-## 4. Modification and contractors
-
-The Licensee may modify the Software solely for its own Internal Use.
-Contractors may make such modifications only while acting on the Licensee's
-behalf and under terms that prevent independent use or disclosure. Modified
-versions may not be distributed or made available independently to third
-parties.
+You may adapt the code internally for your own operations and engage contractors to do so. Contractors may act only on your behalf within your rights, must keep the code confidential and may not exploit it independently. Necessary backup and recovery copies are permitted.
 
 ## 5. Restrictions
 
-Except where the Author has expressly permitted it in writing or mandatory law
-provides otherwise, the Licensee may not distribute, publish, sublicense, sell,
-resell, rent, transfer or share the Software; use it to offer a competing
-software product; remove copyright or license notices; or bypass licensing or
-feature restrictions. Reasonable backup and disaster-recovery copies are
-permitted and remain subject to this license.
+Without separate permission you may not distribute, publish, sublicense, rent or sell the Software itself or modified versions, offer it as a standalone service to other operators or incorporate it into a competing product. You may not remove or obscure copyright or licence notices, falsify activation records or circumvent controls to obtain additional rights. Mandatory rights, particularly for backup, error correction, observation, interoperability and, where applicable, resale, remain unaffected. Independent development remains permitted.
 
 ## 6. Ownership
 
-The Author retains all right, title and interest in the Software and
-Author-created modifications. No rights in the Author's names, logos or
-trademarks are granted. The Licensee retains rights in its own data and
-independently created material.
+The Author retains the rights to the Author’s own work. This licence transfers no trade mark rights. You retain your rights to your own data, content and independent work. Section 6a below is the original permission governing the Marketplace operator and its specified service providers.
 
 ## 6a. Limited permission for Moodle Marketplace
 
@@ -107,30 +77,26 @@ materials. It does not change the licences applicable to Third-Party Components
 or grant any person rights that the Author does not own or have authority to
 grant. All rights not expressly granted remain reserved.
 
-## 7. Third-party components and Moodle
+## 7. Third-party components
 
-The Software is designed to operate with Moodle and calls Moodle APIs. Moodle
-and other Third-Party Components are owned and licensed by their respective
-copyright holders. Their licenses are not replaced or restricted by this
-license. No Moodle core or third-party source code is included unless expressly
-identified with its applicable notice.
+Moodle and third-party components are governed by their own licences. The restrictions above do not limit rights under those licences. See the accompanying copyright and licence notices.
 
-## 8. Warranty and liability
+## 8. Requirements
 
-To the maximum extent permitted by law, the Software is provided “as is” and
-“as available”, without warranties of merchantability, fitness for a particular
-purpose, non-infringement, availability or error-free operation. The Author is
-not liable for indirect, incidental, special or consequential loss, loss of
-profits, revenue, data or business interruption. Liability that cannot lawfully
-be excluded remains unaffected.
+You need a compatible version of Moodle and Storefront. The minimum versions are listed in version.php.
 
-## 9. Termination and general terms
+## 9. End of rights
 
-Rights under this license terminate automatically upon material breach. On
-termination, use must cease and copies must be deleted except where retention
-is required by law. If any provision is unenforceable, the remaining provisions
-remain effective. A separately executed written agreement prevails to the
-extent of a conflict.
+When an entitlement ends, only use dependent on that entitlement ends. Other rights and your content remain unaffected. Termination for good cause follows applicable law. A breach does not automatically end your rights. Before terminating for a material breach you can remedy, the Author must describe the breach to you and give you a reasonable period of at least 30 days from receipt of the notice to remedy it. The Author may terminate on this ground only if that period expires without remedy, unless the law permits immediate termination. Once all usage rights end, stop using the affected Software and delete affected copies, subject to independent rights of use or retention and legal retention duties.
 
-This license is governed by the laws of Germany, excluding conflict-of-law
-rules. Exclusive jurisdiction is agreed where legally permitted.
+## 10. Remedies and liability
+
+Statutory remedies and liability rules apply. Agreed services and guarantees remain in place.
+
+## 11. Governing law
+
+German law applies, excluding the UN Convention on Contracts for the International Sale of Goods. Consumers retain mandatory protection under the law otherwise applicable, particularly in their country of habitual residence. Statutory jurisdiction rules apply. Individual agreements take precedence. Statutory rules replace invalid terms.
+
+## 12. Contact
+
+Andreas Giesen, 108design, andreas@108design.com
