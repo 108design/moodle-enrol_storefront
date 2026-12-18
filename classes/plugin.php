@@ -124,7 +124,7 @@ class enrol_storefront_plugin extends enrol_plugin {
         $mform->addRule('name', get_string('maximumchars', '', 255), 'maxlength', 255, 'client');
         $mform->addHelpButton('name', 'instancename', 'enrol_storefront');
 
-        $mform->addElement('select', 'customint1', get_string('product', 'enrol_storefront'),
+        $mform->addElement('autocomplete', 'customint1', get_string('product', 'enrol_storefront'),
             $this->product_options((int) $context->instanceid, (int) ($instance->customint1 ?? 0)));
         $mform->addHelpButton('customint1', 'product', 'enrol_storefront');
 
