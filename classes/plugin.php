@@ -119,6 +119,8 @@ class enrol_storefront_plugin extends enrol_plugin {
     }
 
     public function edit_instance_form($instance, MoodleQuickForm $mform, $context) {
+        global $PAGE;
+        $PAGE->requires->js_call_amd('enrol_storefront/autocomplete_guard', 'init');
         $mform->addElement('text', 'name', get_string('custominstancename', 'enrol'));
         $mform->setType('name', PARAM_TEXT);
         $mform->addRule('name', get_string('maximumchars', '', 255), 'maxlength', 255, 'client');
